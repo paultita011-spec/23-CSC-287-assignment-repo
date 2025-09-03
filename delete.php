@@ -1,0 +1,1 @@
+<?php require_once 'config.php'; $id=(int)($_POST['id']??0); $stmt=$pdo->prepare('DELETE FROM items WHERE id=:id'); $stmt->execute([':id'=>$id]); header('Location: index.php'); ?>

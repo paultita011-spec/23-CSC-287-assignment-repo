@@ -1,0 +1,16 @@
+body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial; margin:0; background:#eef2ff; color:#0f172a; }
+.wrap { max-width:980px; margin:28px auto; padding:18px; }
+header { display:flex; justify-content:space-between; align-items:center; }
+header h1 { margin:0; }
+.subtitle { margin:0; color: #6b7280; }
+.top { display:flex; gap:12px; align-items:center; margin:16px 0; }
+.formwrap form input { padding:10px; border-radius:8px; border:1px solid #ddd; }
+.btn { background:#7c3aed; color:#fff; padding:8px 12px; border-radius:8px; text-decoration:none; }
+.btn.secondary { background:#e5e7eb; color:#0f172a; }
+table { width:100%; border-collapse:collapse; }
+th,td { padding:12px 8px; border-bottom:1px solid #eee; text-align:left; }
+.actions { display:flex; gap:8px; justify-content:center; }
+input[type=submit].danger { background:#dc2626; color:#fff; border:0; padding:8px 10px; border-radius:8px; cursor:pointer; }
+.formwrap { background:#fff; padding:16px; border-radius:12px; box-shadow:0 6px 20px rgba(2,6,23,0.06); max-width:600px; margin:50px auto; }
+.form-actions { display:flex; gap:8px; margin-top:12px; }
+footer { display:flex; gap:8px; justify-content:center; margin-top: 10%;}
